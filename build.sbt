@@ -1,4 +1,4 @@
-val zioVersion = "2.0.22"
+val zioVersion = "2.2.0"
 
 lazy val root = project
   .in(file("."))
